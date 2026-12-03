@@ -19,6 +19,7 @@ body {
 }
 
 #ej4-01 .contenedor {
+    margin-top: 15dvh;
     background-color: #f0f0f0;
     color: #900;
     position: relative;
@@ -41,6 +42,7 @@ body {
     background-color: violet;
     text-align: center;
     font-size: 3em;
+    margin: 0;
 }
 
 #ej4-03 {
@@ -57,29 +59,44 @@ body {
     color: white;
 }
 
-#ej4-04 .fila {
-    display: flex;
-    justify-content: space-around;
+#ej4-04 .btn {
+    position: relative;
+    margin-top: 50px;
 }
 
-span {
-    background-color: yellow;
+#ej4-04 .tip {
+    display: none;
+    position: absolute;
+    bottom: 100%;
+    left: 0;
+    background-color: black;
+    color: white;
+    padding: 5px;
+    white-space: nowrap;
 }
 
-#ej4-05 .tags {
-    display: flex;
-    justify-content: center;
-    gap: 25px;
+#ej4-04 .btn:hover .tip {
+    display: block;
+}
+
+#ej4-05  {
+    margin: 0;
+    background-color: dodgerblue;
 }   
 
-#ej4-06 .wrap {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 100px;
+#ej4-05 .viewport {
+    position: relative;
+    height: 80vh;
+}   
+
+#ej4-05 .modal {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: lightblue;
+    padding: 30px;
 }
 
-#ej4-06 img {   
-    width: 50px;
-}   
+
 
